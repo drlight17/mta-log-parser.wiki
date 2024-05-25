@@ -18,4 +18,4 @@ Restart postfix service.
 
 Then you will get lock icon in the addition info email modal:
 
-![image](https://github.com/drlight17/mta-log-parser/assets/37434652/f1a65bc3-ec7b-4e08-8fae-751410e035f8)
+![image](https://github.com/drlight17/mta-log-parser/assets/37434652/3973d612-b810-4356-ac45-f447031456f5)
